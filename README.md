@@ -1,4 +1,3 @@
-# Topazfox
 name: Build TOPAZER AI APK
 on:
   workflow_dispatch:
